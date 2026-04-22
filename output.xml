@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-21T00:10:47.284029" rpa="false" schemaversion="5">
+<suite id="s1" name="RobotFrameworkProject" source="C:\Users\hp\PycharmProjects\RobotFrameworkProject">
+<suite id="s1-s1" name="inputTest" source="C:\Users\hp\PycharmProjects\RobotFrameworkProject\inputTest.robot">
+<test id="s1-s1-t1" name="Tester les input boxes" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:10:47.695935" level="INFO">Opening browser 'chrome' to base url 'https://login.salesforce.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-21T00:10:47.695533" elapsed="309.549380"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.246396" elapsed="0.062282"/>
+</kw>
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:57.329013" level="INFO">${titrePage} = Connexion | Salesforce</msg>
+<var>${titrePage}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.309479" elapsed="0.019705"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-21T00:15:57.333626" level="INFO">Connexion | Salesforce</msg>
+<arg>${titrePage}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.331816" elapsed="0.002293"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${titrePage}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.335029" elapsed="0.000918"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:57.342318" level="INFO">Page title is 'Connexion | Salesforce'.</msg>
+<arg>Connexion | Salesforce</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.336449" elapsed="0.006026"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:57.673187" level="INFO">Element 'id:username' is displayed.</msg>
+<arg>id:username</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.342961" elapsed="0.330411"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:username</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.673891" elapsed="0.064195"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:57.738763" level="INFO">Typing text 'ayoub test' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>ayoub test</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.738499" elapsed="0.118566"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:57.884902" level="INFO">Element 'id:password' is displayed.</msg>
+<arg>id:password</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.857748" elapsed="0.027336"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:password</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.885588" elapsed="0.046083"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:57.932393" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-04-21T00:15:57.977359" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>test</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-21T00:15:57.932132" elapsed="0.109168"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:15:58.041964" level="INFO">Clicking button 'id:Login'.</msg>
+<arg>id:Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-21T00:15:58.041720" elapsed="1.366406"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-04-21T00:16:01.410172" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-04-21T00:15:59.408848" elapsed="2.001569"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-04-21T00:16:01.441780" level="INFO">Element 'id:error' is displayed.</msg>
+<arg>id:error</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-21T00:16:01.411416" elapsed="0.030565"/>
+</kw>
+<status status="PASS" start="2026-04-21T00:10:47.694154" elapsed="313.748462"/>
+</test>
+<status status="PASS" start="2026-04-21T00:10:47.353099" elapsed="314.090806"/>
+</suite>
+<status status="PASS" start="2026-04-21T00:10:47.287176" elapsed="314.159054"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="RobotFrameworkProject" id="s1" pass="1" fail="0" skip="0">RobotFrameworkProject</stat>
+<stat name="inputTest" id="s1-s1" pass="1" fail="0" skip="0">RobotFrameworkProject.inputTest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
+NOT RUN" start="2026-04-21T00:15:43.863085" elapsed="0.000106"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<arg>Selenium Practice - Student Registration Form</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.866613" elapsed="0.000118"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.867314" elapsed="0.000154"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>id:gender</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.868148" elapsed="0.000063"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<arg>id:hobbies</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.868733" elapsed="0.000090"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.869458" elapsed="0.000090"/>
+</kw>
+<kw name="Unselect Checkbox" owner="SeleniumLibrary">
+<arg>id:hobbies</arg>
+<doc>Removes the selection of checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.869996" elapsed="0.000087"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>id:demo_basic</arg>
+<arg>option 2</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2026-04-21T00:15:43.870538" elapsed="0.000088"/>
+</kw>
+<status status="FAIL" start="2026-04-21T00:09:47.626141" elapsed="356.245112">WebDriverException: Message: target frame detached
+  (failed to check if window was closed: disconnected: Unable to receive message from renderer)
+  (Session info: chrome=147.0.7727.102)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6dd1929c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6dceba0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6dcc1d916]
+	chromedriver!(No symbol) [0x7ff6dcc0a080]
+	chromedriver!(No symbol) [0x7ff6dcc08eb6]
+	chromedriver!(No symbol) [0x7ff6dcc2f416]
+	chromedriver!(No symbol) [0x7ff6dcc2e6e8]
+	chromedriver!(No symbol) [0x7ff6dccc3f14]
+	chromedriver!(No symbol) [0x7ff6dcc69298]
+	chromedriver!(No symbol) [0x7ff6dcc6a183]
+	chromedriver!GetHandleVerifier [0x7ff6dd1bde0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6dd1b8588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6dd1d9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6dced6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6dcedfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6dcec3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6dcec37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6dcea7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffe6eb43034+14]
+	ntdll!RtlUserThreadStart [0x7ffe6f513691+21]
+</status>
+</test>
+<status status="FAIL" start="2026-04-21T00:09:45.599444" elapsed="358.275664"/>
+</suite>
+<status status="FAIL" start="2026-04-21T00:09:45.479365" elapsed="358.407222"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="RobotFrameworkProject" id="s1" pass="0" fail="1" skip="0">RobotFrameworkProject</stat>
+<stat name="boutonRadiotest" id="s1-s1" pass="0" fail="1" skip="0">RobotFrameworkProject.boutonRadiotest</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-04-21T00:14:47.943616" level="WARN">There was an error managing chromedriver (error decoding response body); using driver found in the cache</msg>
+<msg time="2026-04-21T00:15:43.431864" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.102); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6dd1929c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6dceba0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6dcc1db2d]
+	chromedriver!(No symbol) [0x7ff6dcc08ca2]
+	chromedriver!(No symbol) [0x7ff6dcc2f416]
+	chromedriver!(No symbol) [0x7ff6dcca70e0]
+	chromedriver!(No symbol) [0x7ff6dccc3482]
+	chromedriver!(No symbol) [0x7ff6dcc69298]
+	chromedriver!(No symbol) [0x7ff6dcc6a183]
+	chromedriver!GetHandleVerifier [0x7ff6dd1bde0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6dd1b8588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6dd1d9d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6dced6785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6dcedfacc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6dcec3634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6dcec37e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6dcea7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffe6eb43034+14]
+	ntdll!RtlUserThreadStart [0x7ffe6f513691+21]
+</msg>
+</errors>
+</robot>
